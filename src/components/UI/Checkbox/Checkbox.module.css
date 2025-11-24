@@ -1,0 +1,28 @@
+.checkbox {
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 1.5px solid var(--gray);
+  border-radius: 4px;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  background: #fff;
+}
+
+.checkbox:checked {
+  background: var(--accent);
+  border-color: var(--accent-dark);
+}
+
+.checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}

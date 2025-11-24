@@ -1,0 +1,36 @@
+:root {
+  --accent: #4ecb71;
+  --accent-dark: #3fbf5f;
+  --text: #333;
+  --muted: #9aa0a6;
+  --radius: 8px;
+  --shadow: 0 8px 30px rgba(14,20,26,0.08);
+  --card-width: 380px;
+  --bg: #f6f8fa;
+  --error: #d64545;
+  --gray: #ddd;
+}
+
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+html, body, #root { 
+  height: 100%; 
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+

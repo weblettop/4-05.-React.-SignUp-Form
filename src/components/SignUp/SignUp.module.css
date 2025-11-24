@@ -1,0 +1,87 @@
+.container {
+  width: var(--card-width);
+  background: #fff;
+  border-radius: 12px;
+  padding: 34px 34px 26px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.logoCircle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(78,203,113,0.15);
+}
+
+.logoIcon {
+  width: 28px;
+  height: 28px;
+  color: #fff;
+}
+
+.title {
+  text-align: center;
+  font-weight: 600;
+  font-size: 20px;
+  color: #222;
+  margin: 6px 0 18px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent-dark);
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.fieldError {
+  color: var(--error);
+  font-size: 12px;
+  margin-top: 6px;
+}
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 13px;
+  font-weight: 700;
+   color: var(--text);
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+
+.signin {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.signin a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
